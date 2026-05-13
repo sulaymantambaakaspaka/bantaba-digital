@@ -27,10 +27,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 header {
     background-color: #0d1117;
+    color: #6b7280;
 }
 nav {
     
-    padding: 1rem 1.5rem;
+    padding: 1.5rem 1.5rem;
     display: flex;
     justify-content: space-between;
 }
@@ -38,7 +39,7 @@ nav {
 nav ul {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 2px;
 
 }
 
@@ -48,6 +49,19 @@ nav .logo {
     color: white
 }
 
+nav .nav-item {
+    font-family: 'Sora', serif;
+    font-size: 0.85rem;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+nav .active {
+    
+    color:var(--primary-color);
+    background-color: rgba(255, 255, 255, 0.08);;   
+}
+
 .logo .dot {
     display: inline-block;
     margin-left: 2px;
@@ -55,10 +69,6 @@ nav .logo {
     height: 5px;
     width: 5px;
     background-color: var(--primary-color);
-}
-
-a {
-    color: white
 }
 
 .hero {
@@ -103,5 +113,58 @@ a {
 
 
 .hero .cta-wrapper {
-    margin-top: 20px;
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+
+.btn {
+    padding: 15px 30px;
+    border: 1px solid gray;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #0d1117;
+    border-color: transparent;
+}
+
+.btn-sm {
+    padding: 10px 24px;
+    font-size: 14px;
+}
+
+
+
+.stats {
+    display: flex;
+    gap: 100px;
+    padding: 40px 20px;
+    justify-content: center;
+    color: #6b7280;
+}
+
+.stat-box span {
+    display: block;
+    text-align: center;
+}
+
+.stat-box .stat-value {
+    color: var(--primary-color);
+     font-family: 'Sora', serif;
+     font-size: 2rem;
+     font-weight: 700;
+}
+
+.stat-box .stat-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+    margin-top: 8px;
 }

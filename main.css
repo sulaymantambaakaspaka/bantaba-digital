@@ -1,0 +1,107 @@
+/* Basic CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+/* End of CSS Reset */
+
+:root {
+    --primary-color: #f59e0b;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sora', serif;
+}
+header {
+    background-color: #0d1117;
+}
+nav {
+    
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+nav .logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white
+}
+
+.logo .dot {
+    display: inline-block;
+    margin-left: 2px;
+    border-radius: 50%;
+    height: 5px;
+    width: 5px;
+    background-color: var(--primary-color);
+}
+
+a {
+    color: white
+}
+
+.hero {
+    background-image: linear-gradient(135deg, #0d1117 0%, #1a1f35 60%, #1e293b 100%);
+    /* min-height: 400px; */
+    text-align: center;
+    padding: 4rem 2rem;
+    color: white;
+}
+
+.hero-wrapper {
+    max-width: 600px;
+    margin: auto
+
+}
+.hero .tagline {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #9ca3af
+}
+
+.hero-content {
+    margin-top: 20px;
+}
+.hero h1 {
+    max-width: 500px;
+    margin-inline: auto;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+.hero .highlight {
+    color: var(--primary-color)
+}
+
+.hero p {
+    margin-top: 20px;
+}
+
+
+.hero .cta-wrapper {
+    margin-top: 20px;
+}
